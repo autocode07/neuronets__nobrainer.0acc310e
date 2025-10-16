@@ -1,0 +1,15 @@
+build
+.coverage
+dist
+*.egg-info
+*.ipynb_checkpoints
+/*.ipynb
+__pycache__
+._*
+*.pyc
+*.pytest_cache
+*.sif
+*.simg
+*.tfrec
+*.tfrecords
+scratch
